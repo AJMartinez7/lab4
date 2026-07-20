@@ -1,0 +1,31 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin: 20px;
+}
+
+nav a {
+    margin-right: 12px;
+    color: yellow;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+img {
+    max-width: 600px;
+}
+
+h1, h2 {
+    text-shadow: 2px 2px 4px black;
+}
+
+p {
+    max-width: 900px;
+    background-color: rgba(0, 0, 0, 0.55);
+    padding: 10px;
+    border-radius: 6px;
+}
